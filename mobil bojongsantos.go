@@ -56,15 +56,16 @@ func main() {
 		}
 		fmt.Printf("\n=== TOTAL KESELURUHAN PELANGGAN: Rp %.0f ===\n", grandTotal)
 		inputValid = false
+		fmt.Print("Layani pelanggan berikutnya? (y/n): ")
 		for !inputValid {
-			fmt.Print("Layani pelanggan berikutnya? (y/n): ")
-			fmt.Scanf(" %c", &ulang)
+			fmt.Scanf("%c", &ulang)
 			if ulang == 'y' || ulang == 'Y' {
 				cekUlang, inputValid = true, true
 			} else if ulang == 'n' || ulang == 'N' {
 				cekUlang, inputValid = false, true
-			} else {
+			} else if ulang != '\n' && ulang != '\r' && ulang != ' ' {
 				fmt.Println("Error: input tidak valid, masukkan 'y' atau 'n'.")
+				fmt.Print("layani pelanggan berikutnya? (y/n): ")
 			}
 		}
 	}
