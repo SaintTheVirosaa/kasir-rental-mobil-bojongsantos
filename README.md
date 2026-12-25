@@ -1,4 +1,4 @@
-# tugas-mobil-bojongsantos
+# rental kasir mobil-bojongsantos
 Program berbasis antarmuka baris perintah (CLI) yang ditulis menggunakan bahasa Go untuk mengelola proses pencatatan sewa kendaraan secara sederhana. Aplikasi ini hanya mengandalkan paket standar `fmt` tanpa tambahan *array* atau *library* pihak ketiga.
 
 ## Gambaran Fitur
